@@ -1,4 +1,4 @@
-# Python Cache & Compiled Files
+# --- Python & Virtual Environments ---
 __pycache__/
 *.py[cod]
 *$py.class
@@ -7,30 +7,35 @@ __pycache__/
 *.egg-info/
 dist/
 build/
+.venv/
+env/
+venv/
+ENV/
 
-# Testing & Coverage
+# --- Testing & Coverage ---
 .pytest_cache/
 .tox/
 .coverage
 htmlcov/
 coverage.xml
 
-# IDE & OS Specific
+# --- IDE & OS Specific ---
 .vscode/
 .idea/
 .DS_Store
 *.swp
 *.swo
 
-# Environment variables & secrets
+# --- Environment & Secrets ---
 .env
 
-# Virtual Environments
-.venv/
-env/
-venv/
-ENV/
-
-# Wheelhouse binary cache (exclude heavy wheels, keep gitkeep for CI)
-wheelhouse/*
+# --- Local Build Artifacts & Archives ---
+wheelhouse/
 !wheelhouse/.gitkeep
+*.tgz
+*.tar
+deploy.sh
+docker-compose
+
+# --- CI/CD & Runners ---
+actions-runner/
