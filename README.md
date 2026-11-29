@@ -1,4 +1,4 @@
-# Agentic Multi-Model Financial Research & Backtesting Pipeline
+# Agentic Multi-Model Financial Research & Backtesting Pipeline (FinResPi)
 
 An enterprise-grade, institutional-tier multi-agent financial platform built in Python that automates fundamental research, multi-turn adversarial investment committee debates, vector-augmented RAG retrieval, quantitative backtesting, automated PDF tearsheet generation, live WebSocket streaming, and automated CI container testing.
 
