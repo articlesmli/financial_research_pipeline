@@ -11,6 +11,10 @@ services:
     environment:
       - DATABASE_URL=${DATABASE_URL:-sqlite:///./pipeline_audit.db}
       - ALERT_WEBHOOK_URL=${ALERT_WEBHOOK_URL:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-llama3}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     networks:
       - app-net
     restart: always

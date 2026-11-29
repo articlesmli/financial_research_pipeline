@@ -1,0 +1,38 @@
+# Git & CI/CD
+.git
+.gitignore
+actions-runner/
+.github/
+
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.eggs/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & Coverage
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE & OS Specific
+.vscode/
+.idea/
+.DS_Store
+
+# Local Data & Archives
+data/
+wheelhouse/
+*.tgz
+*.tar
+*.db
