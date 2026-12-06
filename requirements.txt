@@ -22,4 +22,5 @@ langgraph
 pandas
 pytest
 langchain-ollama
-pytest-cov
+pytest-covrank-bm25==0.2.2
+rank_bm25
